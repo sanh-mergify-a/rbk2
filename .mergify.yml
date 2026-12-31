@@ -11,6 +11,6 @@ merge_protections:
 
 queue_rules:
   - name: default
-    merge_method: rebase
+    merge_method: merge
     merge_conditions:
       - check-success = ci
